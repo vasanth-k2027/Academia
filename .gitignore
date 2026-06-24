@@ -1,0 +1,31 @@
+# Node.js dependencies
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Python environment
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Databases
+*.db
+
+# Logs and system generated folders
+logs/
+*.log
+npm-debug.log*
+.system_generated/
+.agents/
+
+# Editor files
+.vscode/
+.idea/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
